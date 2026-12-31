@@ -1,0 +1,30 @@
+[
+  {
+    "type": "engraving",
+    "input": "createindustrial:silicon_wafer",
+    "output": "createindustrial:printed_silicon_wafer"
+  },
+  {
+    "type": "filling",
+    "input": "minecraft:bottle",
+    "output": "minecraft:water_bottle",
+    "fluid": "minecraft:water",
+    "fluidCount": 50
+  },
+  {
+    "type": "pressure_cutting",
+    "input": "createindustrial:printed_silicon_wafer",
+    "output": "createindustrial:silicon_chips]",
+    "outputCount": 8,
+    "fluid": "minecraft:water",
+    "fluidCount": 500
+  },
+  {
+    "type": "super_pressure_cutting",
+    "input": "minecraft:iron_block",
+    "output": "minecraft:iron_ingot",
+    "outputCount": 9,
+    "fluid": "minecraft:water",
+    "fluidCount": 500
+  }
+]
